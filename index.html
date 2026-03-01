@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M&M Delivery</title>
+<link rel="icon" type="jpeg" href="logo.jpeg">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#000;color:#fff;}
+
+header{
+background:#000;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+border-bottom:3px solid #FFD700;
+}
+
+.logo{color:#FFD700;font-size:24px;font-weight:700;}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{color:#FFD700;}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url('https://images.unsplash.com/photo-1550547660-d9450f859349');
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{font-size:48px;color:#FFD700;margin-bottom:20px;}
+.hero p{font-size:20px;margin-bottom:30px;}
+
+.btn{
+background:#E10600;
+padding:12px 25px;
+border:none;
+color:white;
+font-weight:600;
+cursor:pointer;
+border-radius:30px;
+transition:0.3s;
+text-decoration:none;
+display:inline-block;
+}
+
+.btn:hover{background:#FFD700;color:black;}
+
+section{padding:100px 10%;}
+
+.section-title{
+text-align:center;
+font-size:36px;
+color:#FFD700;
+margin-bottom:40px;
+}
+
+.category-title{
+text-align:center;
+font-size:28px;
+color:#FFD700;
+margin:40px 0 30px 0;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#111;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,0.5);
+transition:0.3s;
+}
+
+.card:hover{transform:translateY(-10px);}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-content{padding:20px;}
+
+.card h3{color:#FFD700;margin-bottom:10px;}
+
+.price{
+color:#E10600;
+font-size:20px;
+font-weight:700;
+margin:10px 0;
+}
+
+footer{
+background:#111;
+text-align:center;
+padding:30px;
+border-top:3px solid #FFD700;
+}
+
+@media(max-width:768px){
+.hero h1{font-size:32px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">M&M Delivery</div>
+<nav>
+<a href="#cardapio">Cardápio</a>
+<a href="https://wa.me/5521974445058" target="_blank">Contato</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>O Sabor Que Conquista</h1>
+<p>Os melhores hambúrgueres direto na sua casa.</p>
+<a href="#cardapio" class="btn">Ver Cardápio</a>
+</section>
+
+<section id="cardapio">
+
+<h3 class="category-title">Hambúrgueres</h3>
+<div class="menu">
+
+<div class="card">
+<img src="xburguer.png">
+<div class="card-content">
+<h3>Mickey</h3>
+<p>Pão, hambúrguer, queijo, batata palha e molho.</p>
+<div class="price">R$ 13,00</div>
+<button class="btn" onclick="pedir('Mickey')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="xtudo.jpg">
+<div class="card-content">
+<h3>Minnie</h3>
+<p>Pão, hambúrguer, ovo, bacon, queijo, salada e molho.</p>
+<div class="price">R$ 15,00</div>
+<button class="btn" onclick="pedir('Minnie')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="xduplo.png">
+<div class="card-content">
+<h3>Margarida</h3>
+<p>Pão, dois hambúrgueres, dois ovos, queijo, bacon, salada, batata palha e molho.</p>
+<div class="price">R$ 20,00</div>
+<button class="btn" onclick="pedir('Margarida')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="xtriplo.png">
+<div class="card-content">
+<h3>Donald</h3>
+<p>Pão, três hambúrgueres, bacon, salada e cheddar.</p>
+<div class="price">R$ 20,00</div>
+<button class="btn" onclick="pedir('Donald')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="xpicanha.png">
+<div class="card-content">
+<h3>Pateta</h3>
+<p>Pão, hambúrguer de picanha, ovo duplo, queijo, bacon, salada, batata palha e molho.</p>
+<div class="price">R$ 25,00</div>
+<button class="btn" onclick="pedir('Pateta')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="duplopicanha.png">
+<div class="card-content">
+<h3>Tio Patinhas</h3>
+<p>Pão, dois hambúrguer de picanha, dois ovos duplos, queijo, bacon, salada, batata palha e molho.</p>
+<div class="price">R$ 35,00</div>
+<button class="btn" onclick="pedir('Tio Patinhas')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="sanduiche.png">
+<div class="card-content">
+<h3>Pluto</h3>
+<p>Pão de brioche, carne em tiras, queijo, bacon, salada e molhos.</p>
+<div class="price">R$ 35,00</div>
+<button class="btn" onclick="pedir('Pluto')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="frango.png">
+<div class="card-content">
+<h3>Clarabela</h3>
+<p>Pão de brioche, filé de frango empanado, queijo, bacon, salada e molhos.</p>
+<div class="price">R$ 30,00</div>
+<button class="btn" onclick="pedir('Clarabela')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+</div>
+
+<h3 class="category-title">Combos</h3>
+<div class="menu">
+
+<div class="card">
+<img src="cmbsolteiro.png">
+<div class="card-content">
+<h3>Combo Solteiro</h3>
+<p>Minnie + Batata Pequena + Guaravita</p>
+<div class="price">R$ 25,00</div>
+<button class="btn" onclick="pedir('Combo Solteiro')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="cmbcasal.png">
+<div class="card-content">
+<h3>Combo Casal</h3>
+<p>Dois Minnies + Batata Média + Dois Guaravitas</p>
+<div class="price">R$ 50,00</div>
+<button class="btn" onclick="pedir('Combo Casal')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="cmbfamilia.png">
+<div class="card-content">
+<h3>Combo Família</h3>
+<p>Quatro Minnies + Batata Grande + Refrigerante de 2L</p>
+<div class="price">R$ 100,00</div>
+<button class="btn" onclick="pedir('Combo Margarida')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+</div>
+
+<h3 class="category-title">Batatas</h3>
+
+<div class="menu">
+
+<div class="card">
+<img src="batatam.png">
+<div class="card-content">
+<h3>Batata Turbinada Média</h3>
+<p>Batata, cheddar e calabresa.</p>
+<div class="price">R$ 20,00</div>
+<button class="btn" onclick="pedir('Batata Turbinada Média')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+<div class="card">
+<img src="batatag.png">
+<div class="card-content">
+<h3>Batata Turbinada Grande</h3>
+<p>Batata, cheddar e calabresa.</p>
+<div class="price">R$ 25,00</div>
+<button class="btn" onclick="pedir('Batata Turbinada Grande')">Pedir no WhatsApp</button>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>📍 Condomínio Mar de Paraty</p>
+<p>© 2026 M&M Delivery</p>
+</footer>
+
+<script>
+function pedir(produto){
+let numero="5521974445058";
+let mensagem=`Boa noite! Gostaria de um ${produto}`;
+let url=`https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+window.open(url,"_blank");
+}
+</script>
+
+</body>
+</html>
